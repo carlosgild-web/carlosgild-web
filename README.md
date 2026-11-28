@@ -1,8 +1,8 @@
 # Hi, I'm Carlos Velazquez
 
-**AI Engineer** building LLM agents with guardrails and evaluations, on top of 10+ years of
+**AI Automation Engineer** building LLM agents with guardrails and evaluations, on top of 10+ years of
 automation, enterprise monitoring and legacy modernization. Monterrey, Mexico · open to
-remote AI engineering roles · [LinkedIn](https://www.linkedin.com/in/carlos-v-90b99149)
+remote or Monterrey-based roles · [LinkedIn](https://www.linkedin.com/in/carlos-v-90b99149)
 
 ## Projects
 
