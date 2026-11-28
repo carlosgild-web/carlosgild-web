@@ -9,13 +9,25 @@ remote AI engineering roles · [LinkedIn](https://www.linkedin.com/in/carlos-v-9
 Each one has a short video of a real model at work, with the code and the data behind
 every step, and an evaluation that publishes its failures.
 
-| | |
-|---|---|
-| <img src="https://raw.githubusercontent.com/carlosgild-web/hl-bead-studio/main/docs/showcase/demo.gif" width="360" alt="Bead Studio demo"> | **[Bead Studio](https://github.com/carlosgild-web/hl-bead-studio)** — a glass bead from one sentence to a CAD model, a drawing and a Blender render. CadQuery · OpenCascade · FastAPI · React |
-| <img src="https://raw.githubusercontent.com/carlosgild-web/hl-create-design/main/docs/showcase/demo.gif" width="360" alt="Create Design demo"> | **[Create Design](https://github.com/carlosgild-web/hl-create-design)** — KiCad projects with the company title block, numbers from a mock SAP. FastAPI · React · KiCad |
-| <img src="https://raw.githubusercontent.com/carlosgild-web/luna-hybrid-agent/main/docs/showcase/demo.gif" width="360" alt="Luna Hybrid Agent demo"> | **[Luna Hybrid Agent](https://github.com/carlosgild-web/luna-hybrid-agent)** — a local agent that picks between documents, SQL and an API, and traces every number. Ollama · ChromaDB · FastAPI |
-| <img src="https://raw.githubusercontent.com/carlosgild-web/local-rag-ollama/main/docs/showcase/demo.gif" width="360" alt="Local RAG demo"> | **[Local RAG with Ollama](https://github.com/carlosgild-web/local-rag-ollama)** — cited answers over versioned documents, fully offline. Hybrid search · FTS5 · Chroma |
-| <img src="https://raw.githubusercontent.com/carlosgild-web/windows-system-monitor/master/docs/showcase/demo.gif" width="360" alt="Windows System Monitor demo"> | **[Windows System Monitor](https://github.com/carlosgild-web/windows-system-monitor)** — config-driven monitoring with a local AI incident assistant. PowerShell · Python · Ollama |
+**[Bead Studio](https://github.com/carlosgild-web/hl-bead-studio)** — a glass bead from one sentence to a CAD model, a drawing and a Blender render. CadQuery · OpenCascade · FastAPI · React
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/hl-bead-studio/main/docs/showcase/demo.gif" width="360" alt="Bead Studio demo">
+
+**[Create Design](https://github.com/carlosgild-web/hl-create-design)** — KiCad projects with the company title block, numbers from a mock SAP. FastAPI · React · KiCad
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/hl-create-design/main/docs/showcase/demo.gif" width="360" alt="Create Design demo">
+
+**[Luna Hybrid Agent](https://github.com/carlosgild-web/luna-hybrid-agent)** — a local agent that picks between documents, SQL and an API, and traces every number. Ollama · ChromaDB · FastAPI
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/luna-hybrid-agent/main/docs/showcase/demo.gif" width="360" alt="Luna Hybrid Agent demo">
+
+**[Local RAG with Ollama](https://github.com/carlosgild-web/local-rag-ollama)** — cited answers over versioned documents, fully offline. Hybrid search · FTS5 · Chroma
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/local-rag-ollama/main/docs/showcase/demo.gif" width="360" alt="Local RAG demo">
+
+**[Windows System Monitor](https://github.com/carlosgild-web/windows-system-monitor)** — config-driven monitoring with a local AI incident assistant. PowerShell · Python · Ollama
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/windows-system-monitor/master/docs/showcase/demo.gif" width="360" alt="Windows System Monitor demo">
 
 ## How I build
 
