@@ -6,7 +6,7 @@ remote or Monterrey-based roles · [LinkedIn](https://www.linkedin.com/in/carlos
 
 ## Projects
 
-Each one has a short video of a real model at work, with the code and the data behind
+Each AI project has a short video of a real model at work, with the code and the data behind
 every step, and an evaluation that publishes its failures.
 
 **[Bead Studio](https://github.com/carlosgild-web/hl-bead-studio)** — a glass bead from one sentence to a CAD model, a drawing and a Blender render. CadQuery · OpenCascade · FastAPI · React
@@ -28,6 +28,10 @@ every step, and an evaluation that publishes its failures.
 **[Windows System Monitor](https://github.com/carlosgild-web/windows-system-monitor)** — config-driven monitoring with a local AI incident assistant. PowerShell · Python · Ollama
 
 <img src="https://raw.githubusercontent.com/carlosgild-web/windows-system-monitor/master/docs/showcase/demo.gif" width="360" alt="Windows System Monitor demo">
+
+**[PCB Spec](https://github.com/carlosgild-web/pcb-datasheet-carryover)** — legacy modernization, not AI: a desktop tool I rebuilt that carries Excel data sheet values into a new template version by field meaning. PowerShell · WPF · Pester
+
+<img src="https://raw.githubusercontent.com/carlosgild-web/pcb-datasheet-carryover/main/docs/showcase/demo.gif" width="360" alt="PCB Spec demo">
 
 ## How I build
 
